@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог автомобилей — MEGAMOTORS</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="cars.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body data-page="catalog">
+  <a class="sr skip" href="#main">К содержанию</a>
+  <header></header>
+  <main class="wrap" id="main">
+    <h1>Каталог автомобилей</h1>
+    <div id="search"></div>
+    <div class="section-title results">
+      <h2 id="found" role="status"></h2>
+      <a href="catalog.html" id="reset">Сбросить фильтры</a>
+      <label class="sorting"><span class="sr">Сортировка</span>
+        <select id="sort" form="filters" name="sort">
+          <option value="">По умолчанию</option>
+          <option value="cheap">Сначала дешевле</option>
+          <option value="expensive">Сначала дороже</option>
+          <option value="new">Сначала новее</option>
+          <option value="mileage">С меньшим пробегом</option>
+        </select>
+      </label>
+    </div>
+    <div class="cars" id="cars"></div>
+  </main>
+  <footer></footer>
+</body>
+</html>
